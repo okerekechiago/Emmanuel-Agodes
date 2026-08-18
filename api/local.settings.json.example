@@ -1,0 +1,25 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "FUNCTIONS_WORKER_RUNTIME": "node",
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+    "NODE_ENV": "development",
+    "USE_IN_MEMORY_DB": "true",
+    "CORS_ALLOWED_ORIGINS": "http://localhost:5173,http://127.0.0.1:5173",
+    "COSMOS_ENDPOINT": "https://agodes-cosmos.documents.azure.com:443/",
+    "COSMOS_KEY": "",
+    "COSMOS_DATABASE": "AgodesDB",
+    "COSMOS_VIDEOS_CONTAINER": "Videos",
+    "COSMOS_USERS_CONTAINER": "Users",
+    "COSMOS_COMMENTS_CONTAINER": "Comments",
+    "COSMOS_RATINGS_CONTAINER": "Ratings",
+    "AZURE_STORAGE_ACCOUNT_NAME": "agodesstorage",
+    "AZURE_STORAGE_ACCOUNT_KEY": "",
+    "AZURE_STORAGE_CONTAINER_NAME": "videos"
+  },
+  "Host": {
+    "LocalHttpPort": 7071,
+    "CORS": "http://localhost:5173,http://127.0.0.1:5173",
+    "CORSCredentials": true
+  }
+}
